@@ -25,8 +25,8 @@ func set_tilt(player_rotation) -> void:
 	tilt.z = clamp(TILT_AMOUNT * player_rotation, -0.1, -0.1)
 	if tilt.z == 0:
 		tilt.z = 0.05
-	ANIMATION.get_animation("Sliding").track_set_key_value(8, 1, tilt)
-	ANIMATION.get_animation("Sliding").track_set_key_value(8, 2, tilt)
+	ANIMATION.get_animation("Sliding").track_set_key_value(7, 1, tilt)
+	ANIMATION.get_animation("Sliding").track_set_key_value(7, 2, tilt)
 	
 func finish():
 	transition.emit("CrouchingPlayerState")	
