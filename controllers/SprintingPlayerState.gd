@@ -21,8 +21,11 @@ func update(delta: float) -> void:
 	
 	set_animation_speed(PLAYER.velocity.length())
 	
-	if Input.is_action_just_released("sprint"):
-		transition.emit("WalkingPlayerState")
+	if Input.is_action_just_released("sprint") or PLAYER.velocity.length() == 0:
+		transition.emit("IdlePlayerState")
+		
+	if Input.is_action_just_released("crouch") or PLAYER.velocity.length() > 0:
+		transition.emit("SlidingPlayerState")
 
 func set_animation_speed(spd):
 	var alpha = remap(spd, 0.0, SPEED, 0.0, 1.0)

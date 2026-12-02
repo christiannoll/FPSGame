@@ -11,7 +11,7 @@ class_name SlidingPlayerState extends PlayerMovementState
 
 func enter(previous_state) -> void:
 	set_tilt(PLAYER._current_rotation)
-	ANIMATION.get_animation("Sliding").track_set_key_value(4, 0, Player.velocity.length())
+	ANIMATION.get_animation("Sliding").track_set_key_value(4, 0, PLAYER.velocity.length())
 	ANIMATION.speed_scale = 1.0
 	ANIMATION.play("Sliding", -1.0, SLIDE_ANIM_SPEED)
 	

@@ -9,8 +9,18 @@ extends PlayerMovementState
 
 @onready var CROUCH_SHAPECAST: ShapeCast3D = %ShapeCast3D
 
+var RELEASED: bool = false
+
 func enter(previous_state) -> void:
-	ANIMATION.play("Crouch", -1.0, CROUCH_SPEED)
+	ANIMATION.speed_scale = 1.0
+	if previous_state.name != "SlidingPlayerState":
+		ANIMATION.play("Crouching", -1.0, CROUCH_SPEED)
+	elif previous_state.name == "SlidingPlayerState":
+		ANIMATION.current_animation = "Crouching"
+		ANIMATION.seek(1.0, true)
+		
+func exit() -> void:
+	RELEASED = false
 	
 func update(delta: float) -> void:
 	PLAYER.update_gravity(delta)
@@ -19,6 +29,10 @@ func update(delta: float) -> void:
 		
 	if Input.is_action_just_released("crouch"):
 		uncrouch()
+	elif Input.is_action_just_pressed("crouch") == false and RELEASED == false:
+		RELEASED = true
+		uncrouch()
+		
 		
 func uncrouch():
 	if CROUCH_SHAPECAST.is_colliding() == false and Input.is_action_just_pressed("crouch") == false:
