@@ -19,6 +19,9 @@ func update(delta: float) -> void:
 	PLAYER.update_gravity(delta)
 	#PLAYER.update_input(SPEED, ACCELERATION, DECELARATION)
 	PLAYER.update_velocity()
+	
+	if Input.is_action_just_pressed("jump") and PLAYER.is_on_floor():
+		transition.emit("JumpingPlayerState")
 		
 func set_tilt(player_rotation) -> void:
 	var tilt = Vector3.ZERO
