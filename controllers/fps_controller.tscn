@@ -57,6 +57,9 @@ tracks/2/keys = {
 "values": [Vector3(0, 1.5, 0), Vector3(0, 1, 0)]
 }
 
+[sub_resource type="Animation" id="Animation_uovkr"]
+resource_name = "JumpStart"
+
 [sub_resource type="Animation" id="Animation_xc2pf"]
 length = 0.001
 tracks/0/type = "value"
@@ -358,6 +361,7 @@ tracks/2/keys = {
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_xc2pf"]
 _data = {
 &"Crouch": SubResource("Animation_ca8e7"),
+&"JumpStart": SubResource("Animation_uovkr"),
 &"RESET": SubResource("Animation_xc2pf"),
 &"Sliding": SubResource("Animation_rk4xh"),
 &"Sprinting": SubResource("Animation_bneyr"),
