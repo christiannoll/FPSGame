@@ -57,6 +57,32 @@ tracks/2/keys = {
 "values": [Vector3(0, 1.5, 0), Vector3(0, 1, 0)]
 }
 
+[sub_resource type="Animation" id="Animation_l8yvu"]
+resource_name = "JumpEnd"
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CameraController:rotation:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2),
+"points": PackedFloat32Array(0, -0.25, 0, 0.1, -3.929122e-05, -0.023905955, -0.06666589, -3.7772883e-05, 0.16666667, 9.4433315e-05, -0.0004170271, -0.19999999, -0.00015570712, 0, 0),
+"times": PackedFloat32Array(0, 0.2, 0.5)
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CameraController:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 1.5, 0), Vector3(0, 1.5, 0), Vector3(0, 1.5, 0)]
+}
+
 [sub_resource type="Animation" id="Animation_uovkr"]
 resource_name = "JumpStart"
 tracks/0/type = "bezier"
@@ -417,6 +443,7 @@ tracks/2/keys = {
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_xc2pf"]
 _data = {
 &"Crouch": SubResource("Animation_ca8e7"),
+&"JumpEnd": SubResource("Animation_l8yvu"),
 &"JumpStart": SubResource("Animation_uovkr"),
 &"RESET": SubResource("Animation_xc2pf"),
 &"Sliding": SubResource("Animation_rk4xh"),
