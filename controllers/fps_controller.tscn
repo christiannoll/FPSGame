@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dgro2pfgmo45x" path="res://controllers/scripts/fps_controller.gd" id="1_pgc1p"]
 [ext_resource type="Material" uid="uid://b4gwd5h7ixvct" path="res://materials/player.tres" id="2_gldw4"]
+[ext_resource type="PackedScene" uid="uid://124bull76vjh" path="res://meshes/weapons/crowbar/Crowbar.glb" id="3_5w0k0"]
 [ext_resource type="Script" uid="uid://ur71t1hpx6g3" path="res://scripts/reticle.gd" id="3_xc2pf"]
 [ext_resource type="Theme" uid="uid://bvgrbw3o8xhf7" path="res://ui/themes/debug.tres" id="4_t6fw5"]
 [ext_resource type="Script" uid="uid://c3qnwcy6h4cd1" path="res://scripts/debug.gd" id="5_y677r"]
@@ -466,6 +467,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 shape = SubResource("CapsuleShape3D_u6tj1")
 
 [node name="PlaceholderMesh" type="MeshInstance3D" parent="CollisionShape3D" unique_id=129686016]
+visible = false
 mesh = SubResource("CapsuleMesh_6tv51")
 
 [node name="CameraController" type="Node3D" parent="." unique_id=2067386285]
@@ -475,10 +477,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0016085618, -0.0013532776, -0.00033657462)
 
 [node name="ReflectionProbe" type="ReflectionProbe" parent="CameraController/Camera3D" unique_id=1809194360]
+visible = false
 update_mode = 1
 enable_shadows = true
 
 [node name="WeaponRig" type="Node3D" parent="CameraController/Camera3D" unique_id=1038132690]
+
+[node name="Crowbar2" parent="CameraController/Camera3D/WeaponRig" unique_id=1715488173 instance=ExtResource("3_5w0k0")]
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1838903054]
 libraries/ = SubResource("AnimationLibrary_xc2pf")
