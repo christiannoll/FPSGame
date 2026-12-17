@@ -483,7 +483,7 @@ enable_shadows = true
 
 [node name="WeaponRig" type="Node3D" parent="CameraController/Camera3D" unique_id=1038132690]
 
-[node name="Crowbar2" parent="CameraController/Camera3D/WeaponRig" unique_id=1715488173 instance=ExtResource("3_5w0k0")]
+[node name="Crowbar" parent="CameraController/Camera3D/WeaponRig" unique_id=1715488173 instance=ExtResource("3_5w0k0")]
 transform = Transform3D(0.174724, 0.012842484, -0.9845336, 0.07765059, 0.9966209, 0.02678071, 0.9815507, -0.08112885, 0.17313635, 0.215, -0.31500006, -0.33)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1838903054]
