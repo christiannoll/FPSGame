@@ -24,7 +24,7 @@ func update(delta: float) -> void:
 	if Input.is_action_just_released("sprint") or PLAYER.velocity.length() == 0:
 		transition.emit("IdlePlayerState")
 		
-	if Input.is_action_just_released("crouch") or PLAYER.velocity.length() > 0:
+	if Input.is_action_just_released("crouch") and PLAYER.velocity.length() > 0:
 		transition.emit("SlidingPlayerState")
 		
 	if Input.is_action_just_pressed("jump") and PLAYER.is_on_floor():
