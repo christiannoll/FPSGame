@@ -1,6 +1,8 @@
 [gd_scene format=4 uid="uid://oxdlijj7ebo4"]
 
+[ext_resource type="Script" uid="uid://cyi527b7tvdtu" path="res://meshes/weapons/init_weapon.gd" id="1_48wkw"]
 [ext_resource type="Shader" uid="uid://cw2d8iwakqwjk" path="res://meshes/weapons/weapon.gdshader" id="1_wfuda"]
+[ext_resource type="Resource" uid="uid://v80rbymws2p5" path="res://meshes/weapons/crowbar/crowbar.tres" id="2_kym8v"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_itt7y"]
 render_priority = 0
@@ -85,6 +87,8 @@ shadow_mesh = SubResource("ArrayMesh_27qug")
 [sub_resource type="BoxMesh" id="BoxMesh_48wkw"]
 
 [node name="Weapon" type="Node3D" unique_id=1133786579]
+script = ExtResource("1_48wkw")
+WEAPON_TYPE = ExtResource("2_kym8v")
 
 [node name="WeaponMesh" type="MeshInstance3D" parent="." unique_id=1725890717]
 unique_name_in_owner = true

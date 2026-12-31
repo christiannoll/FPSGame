@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Weapons" format=3 uid="uid://chxbjt0tnbyw6"]
+
+[ext_resource type="ArrayMesh" uid="uid://dxbcxwnx26lu5" path="res://meshes/weapons/crowbar/mesh_crowbar.res" id="1_826hu"]
+[ext_resource type="Script" uid="uid://7cb8ejye7sn" path="res://meshes/weapons/weapons.gd" id="1_b0org"]
+
+[resource]
+script = ExtResource("1_b0org")
+name = &"CrowbarL"
+position = Vector3(0.215, -0.315, -0.33)
+rotation = Vector3(-1.5, 200, 4.5)
+mesh = ExtResource("1_826hu")
+metadata/_custom_type_script = "uid://7cb8ejye7sn"
