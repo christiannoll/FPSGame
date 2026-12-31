@@ -6,7 +6,7 @@
 [resource]
 script = ExtResource("2_77gy3")
 name = &"Crowbar"
-position = Vector3(0.13, -0.156, -0.22)
-rotation = Vector3(-89, 172, 15)
+position = Vector3(0.215, -0.315, -0.33)
+rotation = Vector3(-1.5, -80, 4.5)
 mesh = ExtResource("1_wdldf")
 metadata/_custom_type_script = "uid://7cb8ejye7sn"

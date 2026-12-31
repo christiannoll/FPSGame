@@ -87,9 +87,11 @@ shadow_mesh = SubResource("ArrayMesh_27qug")
 [node name="Weapon" type="Node3D" unique_id=1133786579]
 
 [node name="WeaponMesh" type="MeshInstance3D" parent="." unique_id=1725890717]
+unique_name_in_owner = true
 mesh = SubResource("ArrayMesh_yqc1r")
 surface_material_override/0 = SubResource("ShaderMaterial_co2xa")
 
 [node name="WeaponShadow" type="MeshInstance3D" parent="." unique_id=803413259]
+unique_name_in_owner = true
 visible = false
 mesh = SubResource("BoxMesh_48wkw")
