@@ -22,7 +22,7 @@ shader_parameter/uv1_offset = Vector3(0, 0, 0)
 [sub_resource type="BoxMesh" id="BoxMesh_48wkw"]
 
 [node name="Weapon" type="Node3D" unique_id=1133786579]
-transform = Transform3D(0.17513554, 0.012075509, -0.98447025, 0.07843222, 0.9965757, 0.02617695, 0.9814153, -0.081798695, 0.17358872, 0.215, -0.315, -0.33)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, 0, 0)
 script = ExtResource("1_48wkw")
 WEAPON_TYPE = ExtResource("2_kym8v")
 
