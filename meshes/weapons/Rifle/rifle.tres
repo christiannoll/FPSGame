@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Weapons" format=3 uid="uid://35yslhbwlxht"]
+
+[ext_resource type="ArrayMesh" uid="uid://bdm8heeyq60u7" path="res://meshes/weapons/Rifle/mesh_rifle.res" id="1_gcn27"]
+[ext_resource type="Script" uid="uid://7cb8ejye7sn" path="res://meshes/weapons/weapons.gd" id="1_sufwi"]
+
+[resource]
+script = ExtResource("1_sufwi")
+name = &"Rifle"
+position = Vector3(0.215, -0.315, -0.33)
+mesh = ExtResource("1_gcn27")
+metadata/_custom_type_script = "uid://7cb8ejye7sn"

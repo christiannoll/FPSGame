@@ -22,6 +22,9 @@ func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("weapon2"):
 		WEAPON_TYPE = load("res://meshes/weapons/crowbar2/crowbarL.tres")
 		load_weapon()
+	if event.is_action_pressed("weapon3"):
+		WEAPON_TYPE = load("res://meshes/weapons/Rifle/rifle.tres")
+		load_weapon()
 	
 func load_weapon() -> void:
 	if WEAPON_TYPE == null:
