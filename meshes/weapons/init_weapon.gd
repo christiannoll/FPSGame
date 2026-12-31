@@ -24,6 +24,8 @@ func _input(event: InputEvent) -> void:
 		load_weapon()
 	
 func load_weapon() -> void:
+	if WEAPON_TYPE == null:
+		return
 	weapon_mesh.mesh = WEAPON_TYPE.mesh
 	position = WEAPON_TYPE.position
 	rotation_degrees = WEAPON_TYPE.rotation
